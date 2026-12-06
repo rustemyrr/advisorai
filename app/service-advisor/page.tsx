@@ -14,9 +14,9 @@ import { getPaddlePublicConfig } from "@/lib/paddle-public-config";
 // agents, and the service-advisor SaaS -- the demo, the plans, the checkout --
 // lives here as a product of its own.
 export const metadata: Metadata = {
-  title: "AI for automotive service advisors — AdvisorAI",
+  title: "ИИ ассистент сервисного консультанта — AdvisorAI",
   description:
-    "Turn repair notes into customer estimates, plain-language explanations, and upsell suggestions in seconds.",
+    "Из пары фраз о ремонте — смета по вашему прайс-листу, объяснение простым языком для клиента и допродажа, пока машина на подъёмнике. Регистрация бесплатная, тарифы от $4 в месяц.",
   alternates: { canonical: "/service-advisor" },
 };
 
