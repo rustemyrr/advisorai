@@ -17,14 +17,25 @@ type LanguageContextValue = {
   toggle: () => void;
 };
 
+// Russian is the default because the customers are in Kazakhstan: the server
+// renders Russian, so that is what a crawler indexes and what a link preview
+// in WhatsApp or Telegram shows. English stays a click away in the header for
+// whoever wants it, and the choice is remembered.
+//
+// There is deliberately no detection by browser locale: in Astana an
+// English-language Windows with a Russian-speaking owner is common, so
+// guessing from the locale would switch the site away from the language the
+// visitor actually reads.
+const DEFAULT_LANG: Lang = "ru";
+
 const LanguageContext = createContext<LanguageContextValue>({
-  lang: "en",
-  t: translations.en as Translations,
+  lang: DEFAULT_LANG,
+  t: translations[DEFAULT_LANG] as Translations,
   toggle: () => {},
 });
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>("en");
+  const [lang, setLang] = useState<Lang>(DEFAULT_LANG);
 
   useEffect(() => {
     try {
@@ -33,11 +44,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     } catch {}
   }, []);
 
-  // The server renders lang="en" because the choice lives in localStorage and
-  // it cannot be read there. Once the page is interactive, the real language is
-  // known, so the attribute is corrected here -- that is what a screen reader
-  // reads the page with. Crawlers still see "en"; giving them the right value
-  // needs per-language URLs, which is a bigger change than one attribute.
+  // The server renders lang="ru"; a visitor who has chosen English is only
+  // known once the page is interactive, so the attribute is corrected here --
+  // that is what a screen reader reads the page with. Giving each language a
+  // URL of its own is a bigger change than one attribute.
   useEffect(() => {
     document.documentElement.lang = lang;
   }, [lang]);

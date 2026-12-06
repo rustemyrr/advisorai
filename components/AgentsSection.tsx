@@ -58,9 +58,10 @@ export default function AgentsSection() {
   return (
     <section className="border-b border-gray-100 py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h1 className="max-w-3xl text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
+        {/* h2, not h1: the page's heading is the hero above. */}
+        <h2 className="max-w-3xl text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
           {t.agentsHeadline}
-        </h1>
+        </h2>
         <p className="mt-3 max-w-3xl text-lg text-gray-700 sm:text-xl">
           {t.agentsSubtitle}
         </p>

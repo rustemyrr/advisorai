@@ -14,6 +14,11 @@ export default function Navbar() {
   const pathname = usePathname();
   // #pricing lives on the service-advisor page, not on the home page.
   const onPricingPage = pathname === "/service-advisor";
+  // An account exists for one product out of ten: the service-advisor SaaS.
+  // Everywhere else "start free" sent a reader into signing up for a product
+  // they had not opened, so outside that product the primary button is the
+  // thing that actually applies -- leaving a request.
+  const accountApplies = pathname.startsWith("/service-advisor");
 
   const shortEmail = user?.email
     ? user.email.length > 22
@@ -70,7 +75,7 @@ export default function Navbar() {
                 </span>
               </button>
             </div>
-          ) : (
+          ) : accountApplies ? (
             <button
               type="button"
               onClick={openAuthModal}
@@ -79,6 +84,13 @@ export default function Navbar() {
             >
               {t.startFree}
             </button>
+          ) : (
+            <Link
+              href="/#consultation"
+              className="rounded-md bg-gray-900 px-4 py-2 text-sm font-medium text-white hover:bg-gray-800"
+            >
+              {t.agentRequestCta}
+            </Link>
           )}
         </nav>
       </div>

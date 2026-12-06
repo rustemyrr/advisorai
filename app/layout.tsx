@@ -9,9 +9,13 @@ import { siteUrl } from "@/lib/site";
 
 const inter = Inter({ subsets: ["latin"] });
 
-const title = "AdvisorAI — AI agents for pros";
+// Russian, because the market is Kazakhstan: this is the text a search result
+// and a link preview in WhatsApp or Telegram carry. It also has to name what
+// the whole site sells -- the old description listed three of the ten products
+// and was written when there were three.
+const title = "AdvisorAI — ИИ-ассистенты и агенты для бизнеса";
 const description =
-  "Each agent takes over one job that eats your day and does it on its own: an AI assistant for the director and an AI SMM editor. Plus a separate product for automotive service advisors.";
+  "Ассистент снимает с вас рутину: вечерний отчёт, сметы, соцсети. Агент занимает роль в процессе: отвечает на звонки, записывает клиентов, ведёт заявки. Настройка за несколько дней, доступ к данным остаётся у вас.";
 
 export const metadata: Metadata = {
   // Needed for Open Graph and canonical URLs to come out absolute.
@@ -24,7 +28,7 @@ export const metadata: Metadata = {
     url: siteUrl,
     siteName: "AdvisorAI",
     type: "website",
-    locale: "en_US",
+    locale: "ru_RU",
   },
   twitter: {
     card: "summary_large_image",
@@ -39,7 +43,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="ru">
       <body className={`${inter.className} bg-white text-gray-900 antialiased`}>
         <LanguageProvider>
           <AuthProvider>{children}</AuthProvider>

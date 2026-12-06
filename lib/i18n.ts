@@ -147,6 +147,20 @@ export const translations = {
 
     // Agents for pros
     navAdvisor: "For service advisors",
+    // The first screen of the home page. Until it existed a visitor landed
+    // straight on ten cards and had to work out from them what this company
+    // is, so this says the one thing the cards cannot: what the two kinds of
+    // product are, and what happens after a request.
+    homeHeroTitle: "An agent answers the phone. An assistant writes the report.",
+    homeHeroText:
+      "AdvisorAI builds two kinds of AI coworker for businesses in Kazakhstan: an assistant that takes the routine off a professional, and an agent that holds a role in the process — it talks to your customers, books them in and follows up. On your own number and with your own data.",
+    homeHeroPrimary: "Request a consultation",
+    homeHeroSecondary: "See a report demo",
+    homeHeroFacts: [
+      "Set up in a few days",
+      "Your data stays in your systems",
+      "We start with one job and agree on the result",
+    ],
     agentsHeadline: "Assistants for pros",
     agentsSubtitle: "The ones that make you more effective and make your life simpler",
     agentsSubtext:
@@ -516,6 +530,16 @@ export const translations = {
 
     // Agents for pros
     navAdvisor: "Для автосервисов",
+    homeHeroTitle: "Агент отвечает на звонки. Ассистент собирает отчёт.",
+    homeHeroText:
+      "AdvisorAI делает два вида ИИ-сотрудников для бизнеса в Казахстане: ассистента, который снимает с профессионала рутину, и агента, который занимает роль в процессе — разговаривает с вашими клиентами, записывает их и напоминает о себе. На вашем номере и с вашими данными.",
+    homeHeroPrimary: "Оставить заявку",
+    homeHeroSecondary: "Посмотреть демо отчёта",
+    homeHeroFacts: [
+      "Настройка за несколько дней",
+      "Данные остаются в ваших системах",
+      "Начинаем с одной задачи и договариваемся о результате",
+    ],
     agentsHeadline: "Ассистенты для профессионалов",
     agentsSubtitle: "Те, кто делает вас эффективнее и упрощает вашу жизнь",
     agentsSubtext:

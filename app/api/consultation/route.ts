@@ -31,7 +31,7 @@ function clean(value: unknown, max: number): string {
 // Which page a request may say it came from. An unknown value is treated as
 // the default rather than trusted: the column feeds the notification and the
 // dashboard, and it is written from an unauthenticated request.
-const SOURCES = ["agents", "service-agent"] as const;
+const SOURCES = ["agents", "service-agent", "director-assistant"] as const;
 type Source = (typeof SOURCES)[number];
 
 function cleanSource(value: unknown): Source {
