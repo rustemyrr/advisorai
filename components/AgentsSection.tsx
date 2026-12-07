@@ -38,6 +38,8 @@ export default function AgentsSection() {
       text: t.agentTechText,
       bullets: t.agentTechBullets,
       price: t.priceStandard,
+      href: "/workshop-assistant",
+      cta: lang === "en" ? "Open demo" : "Открыть демо",
     },
     {
       icon: Stethoscope,

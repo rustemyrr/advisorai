@@ -36,6 +36,7 @@ const SOURCES = [
   "service-agent",
   "director-assistant",
   "call-demo",
+  "workshop-assistant",
 ] as const;
 type Source = (typeof SOURCES)[number];
 
