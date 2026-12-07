@@ -21,6 +21,7 @@ export default function AgentsSection() {
       title: t.agentDirectorTitle,
       text: t.agentDirectorText,
       bullets: t.agentDirectorBullets,
+      price: t.priceDirector,
       href: "/director-assistant",
       cta: lang === "en" ? "Open demo" : "Открыть демо",
     },
@@ -29,18 +30,21 @@ export default function AgentsSection() {
       title: t.agentSmmTitle,
       text: t.agentSmmText,
       bullets: t.agentSmmBullets,
+      price: t.priceSmm,
     },
     {
       icon: Gauge,
       title: t.agentTechTitle,
       text: t.agentTechText,
       bullets: t.agentTechBullets,
+      price: t.priceStandard,
     },
     {
       icon: Stethoscope,
       title: t.agentDoctorTitle,
       text: t.agentDoctorText,
       bullets: t.agentDoctorBullets,
+      price: t.priceDoctor,
     },
     // The service-advisor SaaS: an assistant like the other two -- the advisor
     // still writes the estimate, this takes the writing. Its card is the way
@@ -50,6 +54,7 @@ export default function AgentsSection() {
       title: t.agentAdvisorTitle,
       text: t.agentAdvisorText,
       bullets: t.agentAdvisorBullets,
+      price: t.priceAdvisor,
       href: "/service-advisor",
       cta: t.agentAdvisorCta,
     },
@@ -76,6 +81,8 @@ export default function AgentsSection() {
             />
           ))}
         </div>
+
+        <p className="mt-6 max-w-3xl text-sm text-gray-500">{t.priceNote}</p>
 
         <div className="mt-10 rounded-xl border border-gray-200 bg-gray-50 p-6">
           <p className="text-sm font-medium text-gray-500">{t.agentsHowTag}</p>
