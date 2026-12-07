@@ -24,6 +24,7 @@ export default function BusinessAgentsSection() {
       title: t.agentServiceTitle,
       text: t.agentServiceText,
       bullets: t.agentServiceBullets,
+      price: t.priceStandard,
       href: "/service-agent",
       cta: t.agentServiceCta,
     },
@@ -32,6 +33,7 @@ export default function BusinessAgentsSection() {
       title: t.agentClinicTitle,
       text: t.agentClinicText,
       bullets: t.agentClinicBullets,
+      price: t.priceStandard,
       href: "/call-demo#clinic",
       cta: t.callDemoCta,
     },
@@ -40,6 +42,7 @@ export default function BusinessAgentsSection() {
       title: t.agentShopTitle,
       text: t.agentShopText,
       bullets: t.agentShopBullets,
+      price: t.priceStandard,
       href: "/call-demo#shop",
       cta: t.callDemoCta,
     },
@@ -48,12 +51,14 @@ export default function BusinessAgentsSection() {
       title: t.agentLeadTitle,
       text: t.agentLeadText,
       bullets: t.agentLeadBullets,
+      price: t.priceStandard,
     },
     {
       icon: Handshake,
       title: t.agentSalesTitle,
       text: t.agentSalesText,
       bullets: t.agentSalesBullets,
+      price: t.priceStandard,
     },
   ];
 
@@ -73,6 +78,8 @@ export default function BusinessAgentsSection() {
             <AgentCard key={agent.title} {...agent} requestFor={agent.title} />
           ))}
         </div>
+
+        <p className="mt-6 max-w-3xl text-sm text-gray-500">{t.priceNote}</p>
       </div>
     </section>
   );

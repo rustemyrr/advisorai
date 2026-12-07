@@ -177,6 +177,17 @@ export const translations = {
       "A question about the numbers in plain language instead of a report form",
       "Spots what went off on its own and says where to look first",
     ],
+    // Prices as Rustem set them on 2026-12-07. Tenge for everything sold on a
+    // call -- the buyer is in Kazakhstan, and a dollar figure reads like a
+    // translation. The service-advisor SaaS keeps dollars: it is paid by card
+    // through Paddle.
+    priceStandard: "Setup 250 000 ₸, then from 25 000 ₸ a month",
+    priceDirector: "Setup 450 000 ₸, then from 45 000 ₸ a month",
+    priceSmm: "Setup 100 000 ₸, then from 20 000 ₸ a month",
+    priceDoctor: "Setup 250 000 ₸, then from 25 000 ₸ a month per doctor",
+    priceAdvisor: "Free to sign up, plans from $4 a month",
+    priceNote:
+      "These are starting prices. The final one depends on the volume and the number of locations, and we name it on the call — before anything is set up.",
     agentRequestCta: "Request a consultation",
     callDemoCta: "Hear the call",
     consultAbout: (what: string) => `Interested in: ${what}`,
@@ -251,7 +262,7 @@ export const translations = {
       "We start with a call: we look at how the work is done today, pick the one job worth handing over first, and agree on what the agent has to deliver. Setup takes a few days, and you keep access to everything the agent produces.",
     agentAdvisorTitle: "AI assistant for the service advisor",
     agentAdvisorText:
-      "Takes the writing off the front desk. A few words about the repair come back as a customer estimate on your own price list, the same thing in plain language, and an upsell worth mentioning while the car is on the lift. Sign-up is free; the plans start at $4 a month.",
+      "Takes the writing off the front desk. A few words about the repair come back as a customer estimate on your own price list, the same thing in plain language, and an upsell worth mentioning while the car is on the lift.",
     agentAdvisorBullets: [
       "An estimate on your own prices and labour hours, not market averages",
       "An explanation the customer understands without a technician",
@@ -557,6 +568,13 @@ export const translations = {
       "Вопрос о цифрах обычным языком вместо отчётной формы",
       "Сам замечает, что пошло не так, и говорит, куда смотреть в первую очередь",
     ],
+    priceStandard: "Внедрение 250 000 ₸, дальше от 25 000 ₸ в месяц",
+    priceDirector: "Внедрение 450 000 ₸, дальше от 45 000 ₸ в месяц",
+    priceSmm: "Внедрение 100 000 ₸, дальше от 20 000 ₸ в месяц",
+    priceDoctor: "Внедрение 250 000 ₸, дальше от 25 000 ₸ в месяц за врача",
+    priceAdvisor: "Регистрация бесплатная, тарифы от $4 в месяц",
+    priceNote:
+      "Это начальная цена. Окончательная зависит от объёма и числа точек — называем её на созвоне, до того как что-то настраивать.",
     agentRequestCta: "Оставить заявку",
     callDemoCta: "Послушать разговор",
     consultAbout: (what: string) => `Интересует: ${what}`,
@@ -631,7 +649,7 @@ export const translations = {
       "Начинаем с созвона: смотрим, как работа устроена сейчас, выбираем одну задачу, которую стоит отдать первой, и договариваемся о результате. Настройка занимает несколько дней, доступ ко всему, что делает агент, остаётся у вас.",
     agentAdvisorTitle: "ИИ ассистент сервисного консультанта",
     agentAdvisorText:
-      "Снимает писанину со стойки приёмки. Из пары фраз о ремонте получается смета по вашему прайс-листу, то же самое простым языком для клиента и допродажа, о которой стоит сказать, пока машина на подъёмнике. Регистрация бесплатная, тарифы — от $4 в месяц.",
+      "Снимает писанину со стойки приёмки. Из пары фраз о ремонте получается смета по вашему прайс-листу, то же самое простым языком для клиента и допродажа, о которой стоит сказать, пока машина на подъёмнике.",
     agentAdvisorBullets: [
       "Смета по вашим ценам и нормо-часам, а не по средним по рынку",
       "Объяснение, которое клиент понимает без мастера",

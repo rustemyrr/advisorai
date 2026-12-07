@@ -19,6 +19,11 @@ import { useLanguage } from "@/lib/language-context";
  * `href` + `cta` are optional: only an agent with a page of its own carries a
  * link, and that link is the way into the page.
  *
+ * `price` is the one line a buyer looks for first. It sits right above the
+ * actions, so every card answers "how much" before it asks for a phone
+ * number -- a B2B reader who cannot tell 50,000 from 500,000 leaves instead
+ * of asking.
+ *
  * `requestFor` adds the "leave a request" button. It names the agent, which
  * travels to the form so the request says what it is about -- every card leads
  * to the same form, and without the name a lead is a phone number with no
@@ -29,6 +34,7 @@ export default function AgentCard({
   title,
   text,
   bullets,
+  price,
   href,
   cta,
   requestFor,
@@ -37,6 +43,7 @@ export default function AgentCard({
   title: string;
   text: string;
   bullets: readonly string[];
+  price?: string;
   href?: string;
   cta?: string;
   requestFor?: string;
@@ -72,10 +79,14 @@ export default function AgentCard({
         ))}
       </ul>
 
+      {price && (
+        <p className="mt-5 text-sm font-medium text-gray-900">{price}</p>
+      )}
+
       {(requestFor || (href && cta)) && (
         // mt-auto pins the actions to the bottom edge, so they line up across
         // cards of different heights instead of floating mid-card.
-        <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 pt-6">
+        <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-3 pt-5">
           {requestFor && (
             <a
               href="#consultation"
