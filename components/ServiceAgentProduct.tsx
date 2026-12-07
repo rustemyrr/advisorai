@@ -46,14 +46,25 @@ export default function ServiceAgentProduct() {
             >
               {t.saCtaPrimary}
             </a>
+            {/* The written call, not the console: the console needs a login
+                and a migration, so for a shop owner reading this page it is a
+                dead end. The conversation is what they came to judge. */}
+            <Link
+              href="/call-demo#service"
+              className="rounded-md border border-gray-300 px-5 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50"
+            >
+              {t.callDemoCta}
+            </Link>
+          </div>
+          <p className="mt-4 text-sm text-gray-500">
+            {t.saNote}{" "}
             <Link
               href="/service-agent/console"
-              className="rounded-md border border-gray-300 px-5 py-2.5 text-sm font-medium text-gray-700 hover:bg-gray-50"
+              className="text-gray-600 underline underline-offset-2 hover:text-gray-900"
             >
               {t.saCtaConsole}
             </Link>
-          </div>
-          <p className="mt-4 text-sm text-gray-500">{t.saNote}</p>
+          </p>
         </div>
       </section>
 
