@@ -32,12 +32,16 @@ export default function BusinessAgentsSection() {
       title: t.agentClinicTitle,
       text: t.agentClinicText,
       bullets: t.agentClinicBullets,
+      href: "/call-demo#clinic",
+      cta: t.callDemoCta,
     },
     {
       icon: Store,
       title: t.agentShopTitle,
       text: t.agentShopText,
       bullets: t.agentShopBullets,
+      href: "/call-demo#shop",
+      cta: t.callDemoCta,
     },
     {
       icon: Inbox,
