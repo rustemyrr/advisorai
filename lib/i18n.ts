@@ -178,6 +178,7 @@ export const translations = {
       "Spots what went off on its own and says where to look first",
     ],
     agentRequestCta: "Request a consultation",
+    callDemoCta: "Hear the call",
     consultAbout: (what: string) => `Interested in: ${what}`,
     agentSmmTitle: "AI SMM editor",
     agentSmmText:
@@ -557,6 +558,7 @@ export const translations = {
       "Сам замечает, что пошло не так, и говорит, куда смотреть в первую очередь",
     ],
     agentRequestCta: "Оставить заявку",
+    callDemoCta: "Послушать разговор",
     consultAbout: (what: string) => `Интересует: ${what}`,
     agentSmmTitle: "ИИ СММ-монтажёр",
     agentSmmText:

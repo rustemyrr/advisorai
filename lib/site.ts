@@ -14,6 +14,7 @@ export const sitemapPaths = [
   "/service-agent",
   "/service-advisor",
   "/director-assistant",
+  "/call-demo",
   "/terms",
   "/privacy",
   "/refund",
