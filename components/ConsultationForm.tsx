@@ -22,7 +22,12 @@ const inputClass =
 export default function ConsultationForm({
   source = "agents",
 }: {
-  source?: "agents" | "service-agent" | "director-assistant" | "call-demo";
+  source?:
+    | "agents"
+    | "service-agent"
+    | "director-assistant"
+    | "call-demo"
+    | "workshop-assistant";
 } = {}) {
   const { t } = useLanguage();
   const [name, setName] = useState("");
